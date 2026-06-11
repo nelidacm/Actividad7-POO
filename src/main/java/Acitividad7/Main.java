@@ -22,7 +22,7 @@ package Acitividad7;
 	        m2.prestamo();
 	        a2.prestamo();
 
-	        // cambio con setter
+	        // cambio con setter(nombre narrador)
 	        a1.setNarrador("Carlos");
 
 	        // mostrar
